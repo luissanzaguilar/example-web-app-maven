@@ -21,13 +21,23 @@ public class EchoIT {
                 port +
                 "/echo").execute();
 
-        assertThat(response.returnContent().toString(), Matchers.containsString("null"));
+        String version = System.getProperty("project.version");
+
+        assertThat(response.returnContent().toString(), Matchers.containsString(version));
 
     }
 
-    public static void main(String[] args) {
-        float num1 = 20F, num2 = 10F, result;
-        result = num1 * num2;
-        System.out.println(result);
+
+    @Test
+    public void whenNotNullParameterReturnNullString() throws IOException {
+        int port = Integer.getInteger("http.port", 8083);
+        Response response = Request.Get("http://localhost:" +
+                port +
+                "/echo?echo=TestString").execute();
+
+        assertThat(response.returnContent().toString(), Matchers.containsString("TestString"));
+
     }
+
+
 }
