@@ -13,9 +13,9 @@
   <!-- FIXME change it to the project's website -->
   <url>http://www.example.com</url>
   <scm>
-    <connection>ssh://192.168.1.5:61122/volume2/git_repositories/example-web-app-maven</connection>
-    <url>ssh://192.168.1.5:61122/volume2/git_repositories/example-web-app-maven</url>
-    <developerConnection>ssh://192.168.1.5:61122/volume2/git_repositories/example-web-app-maven</developerConnection>
+    <connection>scm:git:file://C:/Workspace/sanz-pruebas/example-web-app</connection>
+    <developerConnection>scm:git:file://C:/Workspace/sanz-pruebas/example-web-app</developerConnection>
+    <url>scm:git:file://C:/Workspace/sanz-pruebas/example-web-app</url>
     <tag>HEAD</tag>
   </scm>
 
