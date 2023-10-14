@@ -274,14 +274,14 @@
   </reporting>
   <distributionManagement>
     <repository>
-      <id>myexample</id>
+      <id>artifactory</id>
       <name>Local repository with released artifacts</name>
-      <url>http://localhost:8080/artifactory/sanz</url>
+      <url>http://localhost:8081/artifactory/libs-release-local</url>
     </repository>
     <snapshotRepository>
-      <id>myexample-snapshot</id>
+      <id>artifactory-snapshot</id>
       <name>Local repository with snapshot artifacts</name>
-      <url>http://localhost:8080/artifactory/sanz-snapshot</url>
+      <url>http://localhost:8081/artifactory/libs-snapshot-local</url>
     </snapshotRepository>
   </distributionManagement>
   <profiles>
