@@ -5,7 +5,7 @@
 
   <groupId>lsz.examples</groupId>
   <artifactId>example-web-app</artifactId>
-  <version>1.0</version>
+  <version>1.1-SNAPSHOT</version>
   <packaging>war</packaging>
 
   <name>example-web-app Maven Webapp</name>
@@ -15,7 +15,7 @@
     <connection>scm:git:file://C:/Workspace/sanz-pruebas/example-web-app</connection>
     <developerConnection>scm:git:file://C:/Workspace/sanz-pruebas/example-web-app</developerConnection>
     <url>scm:git:file://C:/Workspace/sanz-pruebas/example-web-app</url>
-    <tag>example-web-app-1.0</tag>
+    <tag>HEAD</tag>
   </scm>
 
   <properties>
