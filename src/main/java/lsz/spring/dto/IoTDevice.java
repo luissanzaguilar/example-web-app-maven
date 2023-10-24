@@ -7,7 +7,10 @@ import lombok.ToString;
 @Data
 @ToString
 public class IoTDevice {
-    private String device = "Air Conditioner";
-    private String description = "Temperature sensor";
+    private String device;
+    private String description;
 
+    public IoTDevice() {
+        System.out.println("Consrturctecd");
+    }
 }
