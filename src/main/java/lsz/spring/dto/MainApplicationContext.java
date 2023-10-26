@@ -1,5 +1,6 @@
 package lsz.spring.dto;
 
+import lsz.auto.Car;
 import org.springframework.beans.factory.BeanFactory;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
@@ -27,6 +28,18 @@ public class MainApplicationContext {
 
         System.out.println("bean application context: " +myDeviceBean3);
 
+
+        Car myDeviceBean4 = (Car) applicationContext.getBean("mybean1");
+
+        Car myDeviceBean5 = (Car) applicationContext.getBean("mybean2");
+
+        System.out.println("bean anidado con constructor: " +myDeviceBean4);
+        System.out.println("bean anidado con properties: " +myDeviceBean5);
+
+
+
+        Car myDeviceBean6 = (Car) applicationContext.getBean("mybean3");
+        System.out.println("bean anidado con properties: " +myDeviceBean6);
 
     }
 }

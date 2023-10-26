@@ -8,4 +8,37 @@
     <bean id="myIOTDeviceBean2" class="lsz.spring.dto.IoTDevice"/>
     <alias name="myIOTDeviceBean2" alias="myBean2"/>
 
+    <bean id="mybean1" class="lsz.auto.Car">
+        <constructor-arg index="0" value="Volkswagen"></constructor-arg>
+        <constructor-arg index="1" value="pasat"></constructor-arg>
+        <constructor-arg index="2">
+            <bean id="myengine" name="myengine" class="lsz.auto.Engine">
+                <constructor-arg index="0" value="1"></constructor-arg>
+                <constructor-arg index="1" value="Constructor"></constructor-arg>
+            </bean>
+        </constructor-arg>
+    </bean>
+
+    <bean id="mybean2" class="lsz.auto.Car">
+        <property name="brand" value="Marca española"></property>
+        <property name="model" value="Modelo"></property>
+        <property name="engine">
+            <bean id="myengine2" name="myengine2" class="lsz.auto.Engine">
+                <constructor-arg index="0" value="31"></constructor-arg>
+                <constructor-arg index="1" value="Constructor interno"></constructor-arg>
+            </bean>
+        </property>
+    </bean>
+
+
+    <bean id="mybean3" class="lsz.auto.Car" autowire="byType">
+        <property name="brand" value="Marca autowired"></property>
+        <property name="model" value="Modelo"></property>
+    </bean>
+    <bean id="engine" class="lsz.auto.Engine">
+        <constructor-arg index="0" value="31"></constructor-arg>
+        <constructor-arg index="1" value="Constructor autowired"></constructor-arg>
+    </bean>
+
+
 </beans>

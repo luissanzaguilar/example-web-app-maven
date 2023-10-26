@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/context https://www.springframework.org/schema/context/spring-context.xsd">
+
+    <context:annotation-config/> <!-- para que coga la anotación autowire-->
+
+    <bean id="motoBean" class="lsz.auto.Moto">
+        <constructor-arg index="0" value="Marca autowired"></constructor-arg>
+        <constructor-arg index="1" value="Modelo"></constructor-arg>
+    </bean>
+    <bean id="engineBean" class="lsz.auto.Engine">
+        <constructor-arg index="0" value="31"></constructor-arg>
+        <constructor-arg index="1" value="Constructor autowired"></constructor-arg>
+    </bean>
+    <bean id="engineBean2" class="lsz.auto.Engine">
+        <constructor-arg index="0" value="312"></constructor-arg>
+        <constructor-arg index="1" value="Constructor autowired 2"></constructor-arg>
+    </bean>
+
+</beans>
